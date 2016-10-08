@@ -50,6 +50,6 @@ Open three terminals and execute the following :
   mvn test-compile exec:java -Djava.net.preferIPv4Stack=true -Dexec.mainClass="com.github.dexecutor.hazelcast.Node"  -Dexec.classpathScope="test" -Dexec.args="m node-C"
 ```
 
-
+![](https://s6.postimg.org/w6lz6mdjl/dexecutor_hazelcast_execution.png)
 Refer [this example](https://github.com/dexecutor/dexecutor-hazelcast/blob/master/src/test/java/com/github/dexecutor/hazelcast/Node.java) for more detail.
 
