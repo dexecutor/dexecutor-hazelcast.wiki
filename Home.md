@@ -18,7 +18,7 @@ To distribute the execution of tasks using [Hazelcast](https://hazelcast.com/), 
    IExecutorService executorService = instance.getExecutorService("test");
 
 ``` 
-### Step 3 : Create Dexecutor using Ignite
+### Step 3 : Create Dexecutor using Hazelcast
 
 ```java
 
