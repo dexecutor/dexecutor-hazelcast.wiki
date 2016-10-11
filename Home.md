@@ -53,3 +53,5 @@ Open three terminals and execute the following :
 ![](https://s6.postimg.org/w6lz6mdjl/dexecutor_hazelcast_execution.png)
 Refer [this example](https://github.com/dexecutor/dexecutor-hazelcast/blob/master/src/test/java/com/github/dexecutor/hazelcast/Node.java) for more detail.
 
+Refer [this blog post](https://reachmnadeem.wordpress.com/2016/10/11/multi-node-distributed-execution-using-hazelcast-and-dexecutor/) for more detail
+
